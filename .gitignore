@@ -1,0 +1,6 @@
+code .gitignore
+.DS_Store
+*.MOV
+*.mov
+*.mp4
+*.pdf
